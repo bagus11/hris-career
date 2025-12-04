@@ -1,0 +1,3 @@
+- [ ] Create ProtectedRoute component
+- [ ] Edit main.jsx to add BrowserRouter import
+- [ ] Edit App.jsx to add missing imports (Routes, Route, MainLayout, Dashboard)
