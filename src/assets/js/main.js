@@ -1,11 +1,7 @@
-/**
- * Main
- */
-
 'use strict';
-
 window.isRtl = window.Helpers.isRtl();
 window.isDarkStyle = window.Helpers.isDarkStyle();
+
 let menu,
   animate,
   isHorizontalLayout = false;
@@ -79,7 +75,7 @@ if (document.getElementById('layout-menu')) {
   });
 
   // Initialize menu togglers and bind click on each
-  let menuToggler = document.querySelectorAll('.layout-menu-toggle');
+  let menuToggler = document.querySelectorAll('.layout-menu-toggle');  
   menuToggler.forEach(item => {
     item.addEventListener('click', event => {
       event.preventDefault();
